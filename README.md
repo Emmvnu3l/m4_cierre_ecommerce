@@ -8,6 +8,6 @@ Cada tarjeta tiene carga diferida de imagen, botón para sumar al carrito y cont
 Los estilos personalizados están en `assets/css/styles.css` y la lógica principal en `assets/js/app.js`.
 # Screenshot:
 
-`![alt text](image.png)`
+![alt text](image.png)
 
-`![alt text](image-1.png)`
+![alt text](image-1.png)
